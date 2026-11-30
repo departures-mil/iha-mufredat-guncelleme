@@ -1,13 +1,13 @@
 {
- "version": "3.4",
- "file": "paketler/iha_3_4.b64",
- "sha256": "0c622b06763311ec33b571d8d4727c889bff8633e596f48e32e790bc59e095d9",
- "size": 2459672,
- "gzlen": 1644704,
- "date": "2026-11-24T21:06:47Z",
+ "version": "3.5",
+ "file": "paketler/iha_3_5.b64",
+ "sha256": "272545727c5f724259c786607d479d0afee3fc992175d7f7dc0bdf6ba68b1933",
+ "size": 2489894,
+ "gzlen": 1660688,
+ "date": "2026-11-30T15:51:45Z",
  "minShell": 2,
- "notes_tr": "Yeni kurulum programı: bu güncellemeden sonra program \"Yeni kurulum gerekli\" der ve kurulumu tek tuşla indirir (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). Kayıtlar korunur.\n• Güncellemeler artık tamamen kendiliğinden: yeni sürüm arka planda sessizce indirilir, program kapanınca pencere açmadan kurulur; bir sonraki açılışta yeni sürüm gelir. Hemen kurmak isterseniz Güncelle → «Şimdi kur ve yeniden aç».\n• Kurulum gerektiren güncellemeler de sessiz yapılır, kurulum penceresi çıkmaz. Kayıtlara dokunulmaz.",
- "notes_en": "New installer: after this update the program offers the new installation with one click (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). Records are kept.\n• Updates are now fully automatic: the new version downloads quietly in the background and installs without any window when the program closes; the next start opens the new version. To install right away: Update → «Install now and reopen».\n• Updates that need the installer also run silently, no setup window appears. Records are not touched.",
- "notes_ar": "برنامج تثبيت جديد: بعد هذا التحديث يعرض البرنامج التثبيت الجديد بنقرة واحدة (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). السجلات محفوظة.\n• أصبحت التحديثات تلقائية بالكامل: يُنزَّل الإصدار الجديد بهدوء في الخلفية ويُثبَّت دون أي نافذة عند إغلاق البرنامج، ويُفتح الإصدار الجديد في المرة التالية. للتثبيت فوراً: تحديث ← «ثبّت الآن وأعد الفتح».\n• التحديثات التي تحتاج إلى برنامج التثبيت تتم بصمت أيضاً دون ظهور نافذة. لا تُمَسّ السجلات.",
+ "notes_tr": "Yeni kurulum programı: bu güncellemeden sonra program \"Yeni kurulum gerekli\" der ve kurulumu tek tuşla indirir (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). Kayıtlar korunur.\n• Çevrimdışı paketler (OCR, NLLB-200, TranslateGemma) artık bütün programlarda tek indirme: bir program bir paketi indirirken öbür programlar aynı dosyayı ikinci kez indirmez; Ayarlar'daki «Çevrimdışı yapay zekâ» kartında o indirmenin yüzdesi, inen/toplam MB, kalan MB, hız ve süresi «Başka programda iniyor» diye görünür. İndirme bitince bütün programlarda paket kendiliğinden «Kurulu» olur.",
+ "notes_en": "New installer: after this update the program offers the new installation with one click (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). Records are kept.\n• Offline packs (OCR, NLLB-200, TranslateGemma) are now downloaded once for all programs: while one program downloads a pack, the others never download the same files again; their «Offline AI» card in Settings shows that download's percentage, downloaded/total MB, MB left, speed and time as «Downloading in another program». When it finishes, the pack shows as «Installed» in every program.",
+ "notes_ar": "برنامج تثبيت جديد: بعد هذا التحديث يعرض البرنامج التثبيت الجديد بنقرة واحدة (https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest). السجلات محفوظة.\n• أصبحت الحزم دون اتصال (OCR وNLLB-200 وTranslateGemma) تُنزَّل مرة واحدة لجميع البرامج: عندما ينزّل برنامج حزمةً لا تنزّل البرامج الأخرى الملفات نفسها مرة ثانية، وتعرض بطاقة «الذكاء الاصطناعي دون اتصال» في الإعدادات نسبة ذلك التنزيل والميغابايتات المنزّلة/الإجمالية والمتبقية والسرعة والوقت تحت عنوان «يجري التنزيل في برنامج آخر». وعند الانتهاء تظهر الحزمة «مثبَّتة» في كل البرامج.",
  "setup": "https://github.com/departures-mil/iha-mufredat-kaynak/releases/latest"
 }
